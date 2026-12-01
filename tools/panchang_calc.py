@@ -449,6 +449,40 @@ def special_yogas(sr, sr_next, weekday):
             add("Visha Yoga", a, b)
     return found
 
+# Festivals and vrats. Each rule: (name, note, purnimanta masa index, tithi index
+# 0..29, time the tithi must prevail). "pradosh" = the tithi prevails at any
+# point of Pradosh kala (sunset to one fifth of the night after it, about 2 h
+# 24 min). If it prevails in Pradosh on two consecutive days, the first is taken.
+FESTIVALS = [
+    ("Kala Bhairava Jayanti",
+     "Appearance day of Lord Kala Bhairava, the fierce form of Shiva and guardian of Kashi. "
+     "Margashirsha Krishna Ashtami (Purnimanta), observed when Ashtami prevails at Pradosh (dusk).",
+     8, 22, "pradosh"),
+]
+
+
+def _masa_tithi(jd):
+    """(purnimanta masa index, tithi index) at a moment."""
+    s, m = sun_moon(jd)
+    t = int(((m - s) % 360) // 12)
+    am = (int(lon(new_moon_before(jd), swe.SUN)[0] // 30) + 1) % 12
+    return ((am + 1) % 12 if t >= 15 else am), t
+
+
+def festivals(jd_mid):
+    """Festivals for the civil date whose local midnight is jd_mid."""
+    def pradosh(j):
+        a = rise_set(j, BBSR, "set")
+        b = a + (rise_set(j + 1, BBSR, "rise") - a) / 5
+        return {_masa_tithi(a), _masa_tithi(b)}
+    today, prev = pradosh(jd_mid), pradosh(jd_mid - 1)
+    out = []
+    for name, note, masa, tithi, when in FESTIVALS:
+        if when == "pradosh" and (masa, tithi) in today and (masa, tithi) not in prev:
+            out.append({"name": name, "note": note})
+    return out
+
+
 def day_panchang(date):
     """Panchang for one civil date (IST) at Bhubaneswar."""
     midnight = datetime(date.year, date.month, date.day, tzinfo=IST)
@@ -532,6 +566,7 @@ def day_panchang(date):
     return {
         "planet_note": note,
         "special_yogas": specials,
+        "festivals": festivals(jd_mid),
         "hora": hora,
         "date": date.isoformat(),
         "date_label": midnight.strftime("%A, %d %B %Y").replace(" 0", " "),

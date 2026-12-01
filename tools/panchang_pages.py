@@ -42,6 +42,10 @@ h1{font:600 clamp(28px,5vw,42px)/1.15 Georgia,'Times New Roman',serif;color:#fff
 h2{font:600 24px Georgia,'Times New Roman',serif;color:var(--violet);margin:0 0 12px}
 main .wrap{display:flex;flex-direction:column;gap:28px;padding-block:32px 48px}
 .card{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:20px 22px;min-width:0}
+.fest{background:var(--violet);border-color:var(--violet);border-left:4px solid var(--gold);color:#F3E6EF;margin-bottom:24px}
+.fest h2{color:var(--ivory);margin:4px 0 6px}
+.fest .k{color:var(--gold);font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin:0}
+.fest p:last-child{margin:0}
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
 .grid h3{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#7A5C00;margin:0 0 6px}
 .limb{list-style:none;margin:0;padding:0}.limb li{margin:2px 0}.limb span{color:var(--muted);font-size:14px}
@@ -70,6 +74,11 @@ def page(d, days, generated, method, canonical_path, is_today):
     specials = "".join(
         f"<dt>{e(y['name'])}</dt><dd>{e(y['time'])} ({'avoid' if y['kind'] == 'bad' else 'special' if y['kind'] == 'mixed' else 'auspicious'})</dd>"
         for y in d.get("special_yogas", []))
+    fest = "".join(
+        f"<section class='card fest'><p class='k'>Festival today</p><h2>{e(f['name'])}</h2><p>{e(f['note'])}</p></section>"
+        for f in d.get("festivals", []))
+    if d.get("festivals"):
+        desc = " · ".join(f["name"] for f in d["festivals"]) + ". " + desc
     hora = "".join(f"<tr><td>{h['n']}</td><td>{e(h['lord'])}</td><td>{e(h['time'])}</td></tr>" for h in d["hora"]["day"] + d["hora"]["night"])
     links = "".join(
         f"<a href='{x['date']}.html'{' aria-current=\"page\"' if x['date'] == date else ''}>{e(x['date_label'].split(',')[0][:3])}, {int(x['date'][8:])} "
@@ -85,7 +94,7 @@ def page(d, days, generated, method, canonical_path, is_today):
 <p>{e(d['vara'])} · {e(d['paksha'])} · {e(d['masa_purnimanta'])} (Purnimanta) · Vikram Samvat {d['vikram_samvat']}</p></div></section>
 <main><div class="wrap">
 <nav class="days" aria-label="Other days">{links}</nav>
-<section><h2>Pancha anga</h2><div class="grid">
+{fest}<section><h2>Pancha anga</h2><div class="grid">
 <div class="card"><h3>Tithi</h3>{limb(d['tithi'])}</div>
 <div class="card"><h3>Nakshatra</h3>{limb(d['nakshatra'])}</div>
 <div class="card"><h3>Yoga</h3>{limb(d['yoga'])}</div>

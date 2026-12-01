@@ -393,6 +393,14 @@ body{overflow-wrap:break-word}main a,main .val,main p,main li,main dd{overflow-w
 .fee:hover .fee-v,.fee:focus-visible .fee-v,.fee.on .fee-v{visibility:visible}
 .fee:hover .fee-m,.fee:focus-visible .fee-m,.fee.on .fee-m{visibility:hidden}
 .pk-method{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:40px}
+.pk-fest{display:flex;gap:16px;align-items:flex-start;padding:18px 20px;margin-bottom:28px;background:var(--violet);color:var(--lav);border-left:4px solid var(--gold);border-radius:6px}
+.pk-fest-mark{flex:0 0 auto;color:var(--gold);font-size:22px;line-height:1.2}
+.pk-fest-body{display:flex;flex-direction:column;gap:4px;min-width:0}
+.pk-fest-body .pk-k{color:var(--gold)}
+.pk-fest-body b{font-family:var(--display);font-size:26px;font-weight:600;color:var(--ivory);line-height:1.2}
+.pk-fest-note{font-size:15px;line-height:1.6}
+.pk-fest-line{margin:0;font-weight:600;color:var(--violet)}
+.pk-fest-line span{color:var(--gold-ink);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:12px;margin-right:8px}
 .pk-stale{padding:14px 18px;background:#FCEBD6;color:#6B3A00;border-radius:4px;font-size:15px}
 .syl{border-top:1px solid var(--line);padding-top:10px}
 .syl summary{cursor:pointer;color:var(--violet);font-weight:600;list-style:none;display:flex;align-items:center;gap:6px}
@@ -572,7 +580,7 @@ body{overflow-wrap:break-word}main a,main .val,main p,main li,main dd{overflow-w
 
  <section class="band sand" id="today">
   <div class="wrap pk-strip">
-   <div class="pk-strip-head"><p class="eyebrow">Today in Bhubaneswar</p><h2 id="pkStripDate" data-terms>Today’s Panchang</h2><a class="textlink" href="#panchang">Full Panchang and planetary positions</a><a class="textlink" href="#muhurta">Find your auspicious time</a></div>
+   <div class="pk-strip-head"><p class="eyebrow">Today in Bhubaneswar</p><h2 id="pkStripDate" data-terms>Today’s Panchang</h2><p id="pkStripFest" class="pk-fest-line" hidden></p><a class="textlink" href="#panchang">Full Panchang and planetary positions</a><a class="textlink" href="#muhurta">Find your auspicious time</a></div>
    <dl id="pkStrip" data-terms><div><dt class="pk-k">Panchang</dt><dd class="pk-v">Loading today’s data…</dd></div></dl>
   </div>
  </section>
@@ -1080,6 +1088,8 @@ body{overflow-wrap:break-word}main a,main .val,main p,main li,main dd{overflow-w
       document.querySelectorAll(".pk-day").forEach(function(b){b.setAttribute("aria-pressed",+b.dataset.i===cur?"true":"false");});
       var h="";
       if(stale&&cur===firstIdx) h+='<p class="pk-stale" style="margin-bottom:24px">Showing the latest available day while today’s data is being updated.</p>';
+      if(d.festivals&&d.festivals.length) h+=d.festivals.map(function(f){
+        return '<div class="pk-fest" role="note"><span class="pk-fest-mark" aria-hidden="true">✦</span><div class="pk-fest-body"><span class="pk-k">Festival today</span><b>'+esc(f.name)+'</b><span class="pk-fest-note">'+esc(f.note)+'</span></div></div>';}).join("");
       h+='<div class="pk-sec"><div class="pk-sec-head"><h2>Pancha anga</h2><p class="muted small">Bhubaneswar · '+esc(d.vara)+' · '+esc(d.paksha)+'</p></div><div class="pk-limbs">'+
         limb("Tithi",d.tithi)+limb("Nakshatra",d.nakshatra)+limb("Yoga",d.yoga)+limb("Karana",d.karana)+
         '<div class="pk-limb"><span class="pk-k">Vara</span><span class="pk-name">'+esc(d.vara.split(" (")[0])+'</span><span class="pk-till">'+esc(d.vara.split("(")[1].replace(")",""))+', from sunrise</span></div>'+
@@ -1135,6 +1145,8 @@ body{overflow-wrap:break-word}main a,main .val,main p,main li,main dd{overflow-w
     // home strip
     var d0=D.days[firstIdx];
     document.getElementById("pkStripDate").textContent=d0.date_label;
+    var sf=document.getElementById("pkStripFest");
+    if(d0.festivals&&d0.festivals.length){sf.innerHTML='<span>Festival today</span>'+d0.festivals.map(function(f){return '<b>'+esc(f.name)+'</b>';}).join(" · ");sf.hidden=false;}
     strip.innerHTML=[
       ["Tithi",d0.tithi[0].name,"till "+d0.tithi[0].till],["Nakshatra",d0.nakshatra[0].name,"till "+d0.nakshatra[0].till],
       ["Yoga",d0.yoga[0].name,"till "+d0.yoga[0].till],["Sunrise · Sunset",d0.sunrise+" · "+d0.sunset,"Bhubaneswar"],
@@ -1160,6 +1172,7 @@ body{overflow-wrap:break-word}main a,main .val,main p,main li,main dd{overflow-w
       add(d.nakshatra[0].name); sep(" "); add("till "+d.nakshatra[0].till); sep(" · ");
       add(d.yoga[0].name+" yoga"); sep(" · "); add(d.paksha); sep(", ");
       add(d.masa_purnimanta,"month"); add(" (Purnimanta)"); sep(" · "); add("Bhubaneswar");
+      (d.festivals||[]).forEach(function(f){sep(" · "); add(f.name);});
     })();
     document.getElementById("postNote").textContent=(d&&d.planet_note)||"";
     function nice(k){var p=k.split("-");return new Date(+p[0],+p[1]-1,+p[2]).toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long",year:"numeric"});}

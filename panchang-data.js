@@ -1,10 +1,16 @@
 window.PK_PANCHANG = {
- "generated": "2026-12-01 01:07 IST",
+ "generated": "2026-12-01 12:06 IST",
  "method": "Swiss Ephemeris, sidereal zodiac, Lahiri (Chitrapaksha) ayanamsa, mean Rahu",
  "days": [
   {
    "planet_note": "The Moon is in Simha, Magha nakshatra. Retrograde: Saturn in Meena.",
    "special_yogas": [],
+   "festivals": [
+    {
+     "name": "Kala Bhairava Jayanti",
+     "note": "Appearance day of Lord Kala Bhairava, the fierce form of Shiva and guardian of Kashi. Margashirsha Krishna Ashtami (Purnimanta), observed when Ashtami prevails at Pradosh (dusk)."
+    }
+   ],
    "hora": {
     "day": [
      {
@@ -465,6 +471,7 @@ window.PK_PANCHANG = {
   {
    "planet_note": "The Moon is in Simha, Purva Phalguni nakshatra, entering Kanya at 2:59 PM. Mercury enters Vrishchika at 5:27 PM. Retrograde: Saturn in Meena.",
    "special_yogas": [],
+   "festivals": [],
    "hora": {
     "day": [
      {
@@ -925,6 +932,7 @@ window.PK_PANCHANG = {
   {
    "planet_note": "The Moon is in Kanya, Uttara Phalguni nakshatra. Retrograde: Saturn in Meena.",
    "special_yogas": [],
+   "festivals": [],
    "hora": {
     "day": [
      {
@@ -1385,6 +1393,7 @@ window.PK_PANCHANG = {
   {
    "planet_note": "The Moon is in Kanya, Hasta nakshatra, entering Tula at 11:02 PM. Retrograde: Saturn in Meena.",
    "special_yogas": [],
+   "festivals": [],
    "hora": {
     "day": [
      {
@@ -1858,6 +1867,7 @@ window.PK_PANCHANG = {
      "whole": false
     }
    ],
+   "festivals": [],
    "hora": {
     "day": [
      {
@@ -2325,6 +2335,7 @@ window.PK_PANCHANG = {
      "whole": false
     }
    ],
+   "festivals": [],
    "hora": {
     "day": [
      {
@@ -2798,6 +2809,7 @@ window.PK_PANCHANG = {
      "whole": false
     }
    ],
+   "festivals": [],
    "hora": {
     "day": [
      {
