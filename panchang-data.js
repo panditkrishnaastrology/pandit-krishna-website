@@ -1,468 +1,7 @@
 window.PK_PANCHANG = {
- "generated": "2026-12-26 04:39 IST",
+ "generated": "2026-12-27 03:47 IST",
  "method": "Swiss Ephemeris, sidereal zodiac, Lahiri (Chitrapaksha) ayanamsa, mean Rahu",
  "days": [
-  {
-   "planet_note": "The Moon is in Karka, Pushya nakshatra. Retrograde: Jupiter in Simha. Combust: Mercury.",
-   "special_yogas": [],
-   "festivals": [],
-   "hora": {
-    "day": [
-     {
-      "n": 1,
-      "key": "saturn",
-      "lord": "Saturn (Shani)",
-      "time": "6:19 AM – 7:14 AM",
-      "t0": 1798246194,
-      "t1": 1798249466
-     },
-     {
-      "n": 2,
-      "key": "jupiter",
-      "lord": "Jupiter (Guru)",
-      "time": "7:14 AM – 8:08 AM",
-      "t0": 1798249466,
-      "t1": 1798252739
-     },
-     {
-      "n": 3,
-      "key": "mars",
-      "lord": "Mars (Mangala)",
-      "time": "8:08 AM – 9:03 AM",
-      "t0": 1798252739,
-      "t1": 1798256011
-     },
-     {
-      "n": 4,
-      "key": "sun",
-      "lord": "Sun (Surya)",
-      "time": "9:03 AM – 9:58 AM",
-      "t0": 1798256011,
-      "t1": 1798259283
-     },
-     {
-      "n": 5,
-      "key": "venus",
-      "lord": "Venus (Shukra)",
-      "time": "9:58 AM – 10:52 AM",
-      "t0": 1798259283,
-      "t1": 1798262556
-     },
-     {
-      "n": 6,
-      "key": "mercury",
-      "lord": "Mercury (Budha)",
-      "time": "10:52 AM – 11:47 AM",
-      "t0": 1798262556,
-      "t1": 1798265828
-     },
-     {
-      "n": 7,
-      "key": "moon",
-      "lord": "Moon (Chandra)",
-      "time": "11:47 AM – 12:41 PM",
-      "t0": 1798265828,
-      "t1": 1798269101
-     },
-     {
-      "n": 8,
-      "key": "saturn",
-      "lord": "Saturn (Shani)",
-      "time": "12:41 PM – 1:36 PM",
-      "t0": 1798269101,
-      "t1": 1798272373
-     },
-     {
-      "n": 9,
-      "key": "jupiter",
-      "lord": "Jupiter (Guru)",
-      "time": "1:36 PM – 2:30 PM",
-      "t0": 1798272373,
-      "t1": 1798275645
-     },
-     {
-      "n": 10,
-      "key": "mars",
-      "lord": "Mars (Mangala)",
-      "time": "2:30 PM – 3:25 PM",
-      "t0": 1798275645,
-      "t1": 1798278918
-     },
-     {
-      "n": 11,
-      "key": "sun",
-      "lord": "Sun (Surya)",
-      "time": "3:25 PM – 4:19 PM",
-      "t0": 1798278918,
-      "t1": 1798282190
-     },
-     {
-      "n": 12,
-      "key": "venus",
-      "lord": "Venus (Shukra)",
-      "time": "4:19 PM – 5:14 PM",
-      "t0": 1798282190,
-      "t1": 1798285462
-     }
-    ],
-    "night": [
-     {
-      "n": 13,
-      "key": "mercury",
-      "lord": "Mercury (Budha)",
-      "time": "5:14 PM – 6:19 PM",
-      "t0": 1798285462,
-      "t1": 1798289392
-     },
-     {
-      "n": 14,
-      "key": "moon",
-      "lord": "Moon (Chandra)",
-      "time": "6:19 PM – 7:25 PM",
-      "t0": 1798289392,
-      "t1": 1798293322
-     },
-     {
-      "n": 15,
-      "key": "saturn",
-      "lord": "Saturn (Shani)",
-      "time": "7:25 PM – 8:30 PM",
-      "t0": 1798293322,
-      "t1": 1798297252
-     },
-     {
-      "n": 16,
-      "key": "jupiter",
-      "lord": "Jupiter (Guru)",
-      "time": "8:30 PM – 9:36 PM",
-      "t0": 1798297252,
-      "t1": 1798301181
-     },
-     {
-      "n": 17,
-      "key": "mars",
-      "lord": "Mars (Mangala)",
-      "time": "9:36 PM – 10:41 PM",
-      "t0": 1798301181,
-      "t1": 1798305111
-     },
-     {
-      "n": 18,
-      "key": "sun",
-      "lord": "Sun (Surya)",
-      "time": "10:41 PM – 11:47 PM",
-      "t0": 1798305111,
-      "t1": 1798309041
-     },
-     {
-      "n": 19,
-      "key": "venus",
-      "lord": "Venus (Shukra)",
-      "time": "11:47 PM – 12:52 AM",
-      "t0": 1798309041,
-      "t1": 1798312971
-     },
-     {
-      "n": 20,
-      "key": "mercury",
-      "lord": "Mercury (Budha)",
-      "time": "12:52 AM – 1:58 AM",
-      "t0": 1798312971,
-      "t1": 1798316901
-     },
-     {
-      "n": 21,
-      "key": "moon",
-      "lord": "Moon (Chandra)",
-      "time": "1:58 AM – 3:03 AM",
-      "t0": 1798316901,
-      "t1": 1798320830
-     },
-     {
-      "n": 22,
-      "key": "saturn",
-      "lord": "Saturn (Shani)",
-      "time": "3:03 AM – 4:09 AM",
-      "t0": 1798320830,
-      "t1": 1798324760
-     },
-     {
-      "n": 23,
-      "key": "jupiter",
-      "lord": "Jupiter (Guru)",
-      "time": "4:09 AM – 5:14 AM",
-      "t0": 1798324760,
-      "t1": 1798328690
-     },
-     {
-      "n": 24,
-      "key": "mars",
-      "lord": "Mars (Mangala)",
-      "time": "5:14 AM – 6:20 AM",
-      "t0": 1798328690,
-      "t1": 1798332620
-     }
-    ]
-   },
-   "date": "2026-12-26",
-   "date_label": "Saturday, 26 December 2026",
-   "vara": "Shanivara (Saturday)",
-   "sunrise": "6:19 AM",
-   "sunset": "5:14 PM",
-   "moonrise": "7:52 PM",
-   "moonset": "8:24 AM",
-   "paksha": "Krishna Paksha",
-   "tithi": [
-    {
-     "name": "Krishna Tritiya",
-     "till": "8:05 PM",
-     "beyond": false
-    },
-    {
-     "name": "Krishna Chaturthi",
-     "till": "5:13 PM, 27 Dec",
-     "beyond": true
-    }
-   ],
-   "nakshatra": [
-    {
-     "name": "Pushya",
-     "till": "8:13 PM",
-     "beyond": false
-    },
-    {
-     "name": "Ashlesha",
-     "till": "6:04 PM, 27 Dec",
-     "beyond": true
-    }
-   ],
-   "yoga": [
-    {
-     "name": "Vaidhriti",
-     "till": "12:22 AM, 27 Dec",
-     "beyond": false
-    },
-    {
-     "name": "Vishkambha",
-     "till": "8:53 PM, 27 Dec",
-     "beyond": true
-    }
-   ],
-   "karana": [
-    {
-     "name": "Vanija",
-     "till": "9:42 AM",
-     "beyond": false
-    },
-    {
-     "name": "Vishti (Bhadra)",
-     "till": "8:05 PM",
-     "beyond": false
-    },
-    {
-     "name": "Bava",
-     "till": "6:35 AM, 27 Dec",
-     "beyond": true
-    }
-   ],
-   "moon_rashi": "Karka",
-   "sun_rashi": "Dhanu",
-   "masa_amanta": "Margashirsha",
-   "masa_purnimanta": "Pausha",
-   "ritu": "Hemanta",
-   "ayana": "Dakshinayana",
-   "vikram_samvat": 2083,
-   "shaka_samvat": 1948,
-   "rahu_kaal": "9:03 AM – 10:25 AM",
-   "yamaganda": "1:08 PM – 2:30 PM",
-   "gulika": "6:19 AM – 7:41 AM",
-   "abhijit": "11:25 AM – 12:08 PM",
-   "brahma_muhurta": "4:35 AM – 5:27 AM",
-   "ayanamsa": "24°14′03″",
-   "positions_at": "Bhubaneswar sunrise, 6:19 AM IST",
-   "cities": [
-    {
-     "city": "Bhubaneswar",
-     "sunrise": "6:19 AM",
-     "sunset": "5:14 PM"
-    },
-    {
-     "city": "Kolkata",
-     "sunrise": "6:14 AM",
-     "sunset": "4:59 PM"
-    },
-    {
-     "city": "Delhi",
-     "sunrise": "7:11 AM",
-     "sunset": "5:31 PM"
-    },
-    {
-     "city": "Mumbai",
-     "sunrise": "7:09 AM",
-     "sunset": "6:08 PM"
-    },
-    {
-     "city": "Chennai",
-     "sunrise": "6:28 AM",
-     "sunset": "5:50 PM"
-    }
-   ],
-   "planets": [
-    {
-     "key": "sun",
-     "planet": "Sun (Surya)",
-     "longitude": 250.0055,
-     "longitude_dms": "250°00′20″",
-     "rashi": "Dhanu",
-     "rashi_en": "Sagittarius",
-     "rashi_no": 9,
-     "degree": "10°00′20″",
-     "nakshatra": "Mula",
-     "pada": 4,
-     "nak_lord": "Ketu",
-     "speed": 1.0184,
-     "retro": false,
-     "combust": false,
-     "dignity": ""
-    },
-    {
-     "key": "moon",
-     "planet": "Moon (Chandra)",
-     "longitude": 98.0355,
-     "longitude_dms": "98°02′08″",
-     "rashi": "Karka",
-     "rashi_en": "Cancer",
-     "rashi_no": 4,
-     "degree": "8°02′08″",
-     "nakshatra": "Pushya",
-     "pada": 2,
-     "nak_lord": "Saturn",
-     "speed": 15.0143,
-     "retro": false,
-     "combust": false,
-     "dignity": "Own sign"
-    },
-    {
-     "key": "mars",
-     "planet": "Mars (Mangala)",
-     "longitude": 134.7614,
-     "longitude_dms": "134°45′41″",
-     "rashi": "Simha",
-     "rashi_en": "Leo",
-     "rashi_no": 5,
-     "degree": "14°45′41″",
-     "nakshatra": "Purva Phalguni",
-     "pada": 1,
-     "nak_lord": "Venus",
-     "speed": 0.1769,
-     "retro": false,
-     "combust": false,
-     "dignity": ""
-    },
-    {
-     "key": "mercury",
-     "planet": "Mercury (Budha)",
-     "longitude": 246.1868,
-     "longitude_dms": "246°11′12″",
-     "rashi": "Dhanu",
-     "rashi_en": "Sagittarius",
-     "rashi_no": 9,
-     "degree": "6°11′12″",
-     "nakshatra": "Mula",
-     "pada": 2,
-     "nak_lord": "Ketu",
-     "speed": 1.5756,
-     "retro": false,
-     "combust": true,
-     "dignity": ""
-    },
-    {
-     "key": "jupiter",
-     "planet": "Jupiter (Guru)",
-     "longitude": 122.5124,
-     "longitude_dms": "122°30′45″",
-     "rashi": "Simha",
-     "rashi_en": "Leo",
-     "rashi_no": 5,
-     "degree": "2°30′45″",
-     "nakshatra": "Magha",
-     "pada": 1,
-     "nak_lord": "Ketu",
-     "speed": -0.0422,
-     "retro": true,
-     "combust": false,
-     "dignity": ""
-    },
-    {
-     "key": "venus",
-     "planet": "Venus (Shukra)",
-     "longitude": 203.4322,
-     "longitude_dms": "203°25′56″",
-     "rashi": "Tula",
-     "rashi_en": "Libra",
-     "rashi_no": 7,
-     "degree": "23°25′56″",
-     "nakshatra": "Vishakha",
-     "pada": 2,
-     "nak_lord": "Jupiter",
-     "speed": 0.9497,
-     "retro": false,
-     "combust": false,
-     "dignity": "Own sign"
-    },
-    {
-     "key": "saturn",
-     "planet": "Saturn (Shani)",
-     "longitude": 343.9009,
-     "longitude_dms": "343°54′03″",
-     "rashi": "Meena",
-     "rashi_en": "Pisces",
-     "rashi_no": 12,
-     "degree": "13°54′03″",
-     "nakshatra": "Uttara Bhadrapada",
-     "pada": 4,
-     "nak_lord": "Saturn",
-     "speed": 0.0273,
-     "retro": false,
-     "combust": false,
-     "dignity": ""
-    },
-    {
-     "key": "rahu",
-     "planet": "Rahu",
-     "longitude": 298.9229,
-     "longitude_dms": "298°55′23″",
-     "rashi": "Makara",
-     "rashi_en": "Capricorn",
-     "rashi_no": 10,
-     "degree": "28°55′23″",
-     "nakshatra": "Dhanishta",
-     "pada": 2,
-     "nak_lord": "Mars",
-     "speed": -0.053,
-     "retro": true,
-     "combust": false,
-     "dignity": ""
-    },
-    {
-     "key": "ketu",
-     "planet": "Ketu",
-     "longitude": 118.9229,
-     "longitude_dms": "118°55′23″",
-     "rashi": "Karka",
-     "rashi_en": "Cancer",
-     "rashi_no": 4,
-     "degree": "28°55′23″",
-     "nakshatra": "Ashlesha",
-     "pada": 4,
-     "nak_lord": "Mercury",
-     "speed": -0.053,
-     "retro": true,
-     "combust": false,
-     "dignity": ""
-    }
-   ]
-  },
   {
    "planet_note": "The Moon is in Karka, Ashlesha nakshatra, entering Simha at 6:04 PM. Retrograde: Jupiter in Simha. Combust: Mercury.",
    "special_yogas": [
@@ -3296,6 +2835,474 @@ window.PK_PANCHANG = {
      "rashi_en": "Cancer",
      "rashi_no": 4,
      "degree": "28°36′18″",
+     "nakshatra": "Ashlesha",
+     "pada": 4,
+     "nak_lord": "Mercury",
+     "speed": -0.053,
+     "retro": true,
+     "combust": false,
+     "dignity": ""
+    }
+   ]
+  },
+  {
+   "planet_note": "The Moon is in Tula, Swati nakshatra. Retrograde: Jupiter in Simha. Combust: Mercury.",
+   "special_yogas": [
+    {
+     "name": "Sarvartha Siddhi Yoga",
+     "kind": "good",
+     "time": "6:22 AM – 7:19 PM",
+     "whole": false
+    }
+   ],
+   "festivals": [],
+   "hora": {
+    "day": [
+     {
+      "n": 1,
+      "key": "saturn",
+      "lord": "Saturn (Shani)",
+      "time": "6:22 AM – 7:17 AM",
+      "t0": 1798851153,
+      "t1": 1798854433
+     },
+     {
+      "n": 2,
+      "key": "jupiter",
+      "lord": "Jupiter (Guru)",
+      "time": "7:17 AM – 8:11 AM",
+      "t0": 1798854433,
+      "t1": 1798857713
+     },
+     {
+      "n": 3,
+      "key": "mars",
+      "lord": "Mars (Mangala)",
+      "time": "8:11 AM – 9:06 AM",
+      "t0": 1798857713,
+      "t1": 1798860993
+     },
+     {
+      "n": 4,
+      "key": "sun",
+      "lord": "Sun (Surya)",
+      "time": "9:06 AM – 10:01 AM",
+      "t0": 1798860993,
+      "t1": 1798864273
+     },
+     {
+      "n": 5,
+      "key": "venus",
+      "lord": "Venus (Shukra)",
+      "time": "10:01 AM – 10:55 AM",
+      "t0": 1798864273,
+      "t1": 1798867552
+     },
+     {
+      "n": 6,
+      "key": "mercury",
+      "lord": "Mercury (Budha)",
+      "time": "10:55 AM – 11:50 AM",
+      "t0": 1798867552,
+      "t1": 1798870832
+     },
+     {
+      "n": 7,
+      "key": "moon",
+      "lord": "Moon (Chandra)",
+      "time": "11:50 AM – 12:45 PM",
+      "t0": 1798870832,
+      "t1": 1798874112
+     },
+     {
+      "n": 8,
+      "key": "saturn",
+      "lord": "Saturn (Shani)",
+      "time": "12:45 PM – 1:39 PM",
+      "t0": 1798874112,
+      "t1": 1798877392
+     },
+     {
+      "n": 9,
+      "key": "jupiter",
+      "lord": "Jupiter (Guru)",
+      "time": "1:39 PM – 2:34 PM",
+      "t0": 1798877392,
+      "t1": 1798880672
+     },
+     {
+      "n": 10,
+      "key": "mars",
+      "lord": "Mars (Mangala)",
+      "time": "2:34 PM – 3:29 PM",
+      "t0": 1798880672,
+      "t1": 1798883951
+     },
+     {
+      "n": 11,
+      "key": "sun",
+      "lord": "Sun (Surya)",
+      "time": "3:29 PM – 4:23 PM",
+      "t0": 1798883951,
+      "t1": 1798887231
+     },
+     {
+      "n": 12,
+      "key": "venus",
+      "lord": "Venus (Shukra)",
+      "time": "4:23 PM – 5:18 PM",
+      "t0": 1798887231,
+      "t1": 1798890511
+     }
+    ],
+    "night": [
+     {
+      "n": 13,
+      "key": "mercury",
+      "lord": "Mercury (Budha)",
+      "time": "5:18 PM – 6:23 PM",
+      "t0": 1798890511,
+      "t1": 1798894433
+     },
+     {
+      "n": 14,
+      "key": "moon",
+      "lord": "Moon (Chandra)",
+      "time": "6:23 PM – 7:29 PM",
+      "t0": 1798894433,
+      "t1": 1798898355
+     },
+     {
+      "n": 15,
+      "key": "saturn",
+      "lord": "Saturn (Shani)",
+      "time": "7:29 PM – 8:34 PM",
+      "t0": 1798898355,
+      "t1": 1798902276
+     },
+     {
+      "n": 16,
+      "key": "jupiter",
+      "lord": "Jupiter (Guru)",
+      "time": "8:34 PM – 9:39 PM",
+      "t0": 1798902276,
+      "t1": 1798906198
+     },
+     {
+      "n": 17,
+      "key": "mars",
+      "lord": "Mars (Mangala)",
+      "time": "9:39 PM – 10:45 PM",
+      "t0": 1798906198,
+      "t1": 1798910120
+     },
+     {
+      "n": 18,
+      "key": "sun",
+      "lord": "Sun (Surya)",
+      "time": "10:45 PM – 11:50 PM",
+      "t0": 1798910120,
+      "t1": 1798914041
+     },
+     {
+      "n": 19,
+      "key": "venus",
+      "lord": "Venus (Shukra)",
+      "time": "11:50 PM – 12:56 AM",
+      "t0": 1798914041,
+      "t1": 1798917963
+     },
+     {
+      "n": 20,
+      "key": "mercury",
+      "lord": "Mercury (Budha)",
+      "time": "12:56 AM – 2:01 AM",
+      "t0": 1798917963,
+      "t1": 1798921885
+     },
+     {
+      "n": 21,
+      "key": "moon",
+      "lord": "Moon (Chandra)",
+      "time": "2:01 AM – 3:06 AM",
+      "t0": 1798921885,
+      "t1": 1798925807
+     },
+     {
+      "n": 22,
+      "key": "saturn",
+      "lord": "Saturn (Shani)",
+      "time": "3:06 AM – 4:12 AM",
+      "t0": 1798925807,
+      "t1": 1798929728
+     },
+     {
+      "n": 23,
+      "key": "jupiter",
+      "lord": "Jupiter (Guru)",
+      "time": "4:12 AM – 5:17 AM",
+      "t0": 1798929728,
+      "t1": 1798933650
+     },
+     {
+      "n": 24,
+      "key": "mars",
+      "lord": "Mars (Mangala)",
+      "time": "5:17 AM – 6:22 AM",
+      "t0": 1798933650,
+      "t1": 1798937572
+     }
+    ]
+   },
+   "date": "2027-01-02",
+   "date_label": "Saturday, 2 January 2027",
+   "vara": "Shanivara (Saturday)",
+   "sunrise": "6:22 AM",
+   "sunset": "5:18 PM",
+   "moonrise": "1:33 AM",
+   "moonset": "12:55 PM",
+   "paksha": "Krishna Paksha",
+   "tithi": [
+    {
+     "name": "Krishna Dashami",
+     "till": "2:24 PM",
+     "beyond": false
+    },
+    {
+     "name": "Krishna Ekadashi",
+     "till": "4:08 PM, 03 Jan",
+     "beyond": true
+    }
+   ],
+   "nakshatra": [
+    {
+     "name": "Swati",
+     "till": "7:19 PM",
+     "beyond": false
+    },
+    {
+     "name": "Vishakha",
+     "till": "9:37 PM, 03 Jan",
+     "beyond": true
+    }
+   ],
+   "yoga": [
+    {
+     "name": "Sukarma",
+     "till": "11:28 AM",
+     "beyond": false
+    },
+    {
+     "name": "Dhriti",
+     "till": "11:37 AM, 03 Jan",
+     "beyond": true
+    }
+   ],
+   "karana": [
+    {
+     "name": "Vishti (Bhadra)",
+     "till": "2:24 PM",
+     "beyond": false
+    },
+    {
+     "name": "Bava",
+     "till": "3:13 AM, 03 Jan",
+     "beyond": false
+    },
+    {
+     "name": "Balava",
+     "till": "4:08 PM, 03 Jan",
+     "beyond": true
+    }
+   ],
+   "moon_rashi": "Tula",
+   "sun_rashi": "Dhanu",
+   "masa_amanta": "Margashirsha",
+   "masa_purnimanta": "Pausha",
+   "ritu": "Hemanta",
+   "ayana": "Dakshinayana",
+   "vikram_samvat": 2084,
+   "shaka_samvat": 1949,
+   "rahu_kaal": "9:06 AM – 10:28 AM",
+   "yamaganda": "1:12 PM – 2:34 PM",
+   "gulika": "6:22 AM – 7:44 AM",
+   "abhijit": "11:28 AM – 12:12 PM",
+   "brahma_muhurta": "4:38 AM – 5:30 AM",
+   "ayanamsa": "24°14′03″",
+   "positions_at": "Bhubaneswar sunrise, 6:22 AM IST",
+   "cities": [
+    {
+     "city": "Bhubaneswar",
+     "sunrise": "6:22 AM",
+     "sunset": "5:18 PM"
+    },
+    {
+     "city": "Kolkata",
+     "sunrise": "6:16 AM",
+     "sunset": "5:03 PM"
+    },
+    {
+     "city": "Delhi",
+     "sunrise": "7:14 AM",
+     "sunset": "5:35 PM"
+    },
+    {
+     "city": "Mumbai",
+     "sunrise": "7:12 AM",
+     "sunset": "6:12 PM"
+    },
+    {
+     "city": "Chennai",
+     "sunrise": "6:31 AM",
+     "sunset": "5:54 PM"
+    }
+   ],
+   "planets": [
+    {
+     "key": "sun",
+     "planet": "Sun (Surya)",
+     "longitude": 257.1396,
+     "longitude_dms": "257°08′23″",
+     "rashi": "Dhanu",
+     "rashi_en": "Sagittarius",
+     "rashi_no": 9,
+     "degree": "17°08′23″",
+     "nakshatra": "Purva Ashadha",
+     "pada": 2,
+     "nak_lord": "Venus",
+     "speed": 1.0193,
+     "retro": false,
+     "combust": false,
+     "dignity": ""
+    },
+    {
+     "key": "moon",
+     "planet": "Moon (Chandra)",
+     "longitude": 193.3469,
+     "longitude_dms": "193°20′49″",
+     "rashi": "Tula",
+     "rashi_en": "Libra",
+     "rashi_no": 7,
+     "degree": "13°20′49″",
+     "nakshatra": "Swati",
+     "pada": 3,
+     "nak_lord": "Rahu",
+     "speed": 12.3843,
+     "retro": false,
+     "combust": false,
+     "dignity": ""
+    },
+    {
+     "key": "mars",
+     "planet": "Mars (Mangala)",
+     "longitude": 135.7463,
+     "longitude_dms": "135°44′47″",
+     "rashi": "Simha",
+     "rashi_en": "Leo",
+     "rashi_no": 5,
+     "degree": "15°44′47″",
+     "nakshatra": "Purva Phalguni",
+     "pada": 1,
+     "nak_lord": "Venus",
+     "speed": 0.1027,
+     "retro": false,
+     "combust": false,
+     "dignity": ""
+    },
+    {
+     "key": "mercury",
+     "planet": "Mercury (Budha)",
+     "longitude": 257.3299,
+     "longitude_dms": "257°19′48″",
+     "rashi": "Dhanu",
+     "rashi_en": "Sagittarius",
+     "rashi_no": 9,
+     "degree": "17°19′48″",
+     "nakshatra": "Purva Ashadha",
+     "pada": 2,
+     "nak_lord": "Venus",
+     "speed": 1.6093,
+     "retro": false,
+     "combust": true,
+     "dignity": ""
+    },
+    {
+     "key": "jupiter",
+     "planet": "Jupiter (Guru)",
+     "longitude": 122.1404,
+     "longitude_dms": "122°08′26″",
+     "rashi": "Simha",
+     "rashi_en": "Leo",
+     "rashi_no": 5,
+     "degree": "2°08′26″",
+     "nakshatra": "Magha",
+     "pada": 1,
+     "nak_lord": "Ketu",
+     "speed": -0.0639,
+     "retro": true,
+     "combust": false,
+     "dignity": ""
+    },
+    {
+     "key": "venus",
+     "planet": "Venus (Shukra)",
+     "longitude": 210.2933,
+     "longitude_dms": "210°17′36″",
+     "rashi": "Vrishchika",
+     "rashi_en": "Scorpio",
+     "rashi_no": 8,
+     "degree": "0°17′36″",
+     "nakshatra": "Vishakha",
+     "pada": 4,
+     "nak_lord": "Jupiter",
+     "speed": 1.0075,
+     "retro": false,
+     "combust": false,
+     "dignity": ""
+    },
+    {
+     "key": "saturn",
+     "planet": "Saturn (Shani)",
+     "longitude": 344.1349,
+     "longitude_dms": "344°08′06″",
+     "rashi": "Meena",
+     "rashi_en": "Pisces",
+     "rashi_no": 12,
+     "degree": "14°08′06″",
+     "nakshatra": "Uttara Bhadrapada",
+     "pada": 4,
+     "nak_lord": "Saturn",
+     "speed": 0.0395,
+     "retro": false,
+     "combust": false,
+     "dignity": ""
+    },
+    {
+     "key": "rahu",
+     "planet": "Rahu",
+     "longitude": 298.5519,
+     "longitude_dms": "298°33′07″",
+     "rashi": "Makara",
+     "rashi_en": "Capricorn",
+     "rashi_no": 10,
+     "degree": "28°33′07″",
+     "nakshatra": "Dhanishta",
+     "pada": 2,
+     "nak_lord": "Mars",
+     "speed": -0.053,
+     "retro": true,
+     "combust": false,
+     "dignity": ""
+    },
+    {
+     "key": "ketu",
+     "planet": "Ketu",
+     "longitude": 118.5519,
+     "longitude_dms": "118°33′07″",
+     "rashi": "Karka",
+     "rashi_en": "Cancer",
+     "rashi_no": 4,
+     "degree": "28°33′07″",
      "nakshatra": "Ashlesha",
      "pada": 4,
      "nak_lord": "Mercury",
